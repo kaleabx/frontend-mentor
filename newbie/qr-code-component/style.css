@@ -43,7 +43,7 @@ body {
     background-color: var(--white);
     padding: var(--sp-200) var(--sp-200) var(--sp-500);
     border-radius: 20px;
-    box-shadow: ;
+    box-shadow: 0 25px 25px 0 rgba(0, 0, 0, 4.77%);
 }
 
 section {
