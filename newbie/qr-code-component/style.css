@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+html {
+  box-sizing: border-box;
+}
+
+:root {
+  --slate-900: hsl(218, 44%, 22%);
+  --slate-500: hsl(216, 15%, 48%);
+  --slate-300: hsl(212, 45%, 89%);
+  --white: hsl(0, 0%, 100%);
+
+  --text-preset-1: bold 22px/1.2 'Outfit', sans-serif;
+  --text-preset-2: normal 15px/1.4 'Outfit', sans-serif;
+
+  --sp-500: 40px;
+  --sp-300: 24px;
+  --sp-200: 16px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--slate-300);
+  align-content: center;
+  font: var(--text-preset-2);
+}
+
+.card {
+    width: 320px;
+    margin: auto;
+    background-color: var(--white);
+    padding: var(--sp-200) var(--sp-200) var(--sp-500);
+    border-radius: 20px;
+    box-shadow: ;
+}
+
+section {
+    margin-top: 24px;
+    text-align: center;
+    padding-inline: var(--sp-200);
+    color: var(--slate-500);
+}
+
+h1 {
+    font: var(--text-preset-1);
+    color: var(--slate-900);
+}
+
