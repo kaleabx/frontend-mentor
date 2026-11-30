@@ -18,11 +18,13 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor](https
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL:  (https://github.com/kaleabx/frontend-mentor/tree/main/newbie/blog-preview-card)
+- Live Site URL: (https://blog-preview-card-cn.netlify.app/)
 
 ## My process
-I approached the project by carefully structuring the HTML with CSS in mind. I used flexbox for the layout. As this is a one dimensional single column layout, flexbox fits perfectly.
+
+I structured the HTML with the CSS layout in mind and used Flexbox to arrange the content in a single column.
+Since the layout is one-dimensional, Flexbox was a natural fit.
 
 ### Built with
 - Semantic HTML5 markup
@@ -33,9 +35,9 @@ I approached the project by carefully structuring the HTML with CSS in mind. I u
 
 ### What I learned
 
-- how to make use of the 'min()' function for bounding the maximum width.
-- used the clamp function to make the heading font responsive in mobile and desktop
-- how to crop with 'object-fit: cover' and setting similar height for both viewports.
+- Using CSS min() to set responsive widths with a maximum limit.
+- Using clamp() to create responsive heading font sizes.
+- Using object-fit: cover; to crop images while maintaining their aspect ratio.
 
 
 
