@@ -18,8 +18,8 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor](https
 
 ### Links
 
-- Solution URL:  (https://github.com/kaleabx/frontend-mentor/tree/main/newbie/blog-preview-card)
-- Live Site URL: (https://blog-preview-card-cn.netlify.app/)
+- Solution URL:  [View Source Code](https://github.com/kaleabx/frontend-mentor/tree/main/newbie/blog-preview-card)
+- Live Site URL: [View Live Site](https://blog-preview-card-cn.netlify.app/)
 
 ## My process
 
